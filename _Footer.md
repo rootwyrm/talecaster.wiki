@@ -1,0 +1,1 @@
+`Copyright (C) 2016-*, Phillip R. Jaenke and contributors. All rights reserved.`
